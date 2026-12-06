@@ -1,0 +1,13 @@
+NOTICE
+
+This entry's solver was written from scratch for the make.fun bounty. It
+implements Herbert Kociemba's two-phase algorithm as described in his
+publications and in the reference implementations the competition names
+(Cube Explorer, min2phase, kociemba, cubejs).
+
+The cubie model and facelet conventions (corner/edge numbering, the six
+face turns, Kociemba's 54-letter facelet order) follow the competition
+kit's own definition, which is derived from cubejs 1.3.2 (MIT,
+Copyright (c) 2013-2017 Petri Lehtinen, Copyright (c) 2018 Ludovic
+Fernandez). No kit source file is included in this repository: cube.ts,
+solver.ts and main.ts are original code.
