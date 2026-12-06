@@ -49,22 +49,29 @@ is replayed on the original cube before it is accepted.
 |------|-------|-----|--------|
 | i001 | 19 | 16 | 767.313 |
 | i002 | 20 | 14 | 592.000 |
-| i003 | 20 | 15 | 650.000 |
+| i003 | 19 | 15 | 698.615 |
 | i004 | 19 | 14 | 634.349 |
 | i005 | 19 | 16 | 767.313 |
 | i006 | 19 | 14 | 634.349 |
 | i007 | 20 | 16 | 712.000 |
-| i008 | 19 | 15 | 698.615 |
-| i009 | 20 | 15 | 650.000 |
+| i008 | 18 | 15 | 755.556 |
+| i009 | 19 | 15 | 698.615 |
 | i010 | 16 | 15 | 903.125 |
 
-Score **700,906** on the 20261206 practice set (house baseline two-phase
-1.0.0 measured on the same set: 585,405 — strictly above, +115,501),
-all 10 instances answered, total 191 moves. Two grade-local executions
-took 18.5 s and 19.9 s of the 60 s wall budget, and the L1 regrade
+Score **716,323** on the 20261206 practice set (house baseline two-phase
+1.0.0 measured on the same set: 585,405 — strictly above, +130,918),
+all 10 instances answered, total 188 moves. Two grade-local executions
+took 39.2 s and 39.4 s of the 60 s wall budget, and the L1 regrade
 reproduced the outputs byte for byte. A direct double run of
 `node main.ts` on the practice input also produced byte-identical outputs
 (`diff -r` clean).
+
+Stage 2 (see `main.ts`): cubes still at 20 moves after the first six
+viewpoints get six further orientations (180°/270° spins about the F/B
+and R/L axes, plus two inverses) at 6M nodes each, drawing on a separate
+180M-node pool capped so a harder final draw cannot push the run near
+the 60 s wall (worst case ≈ 950M nodes ≈ 50 s at the measured
+~20M nodes/s).
 
 ## Files
 
