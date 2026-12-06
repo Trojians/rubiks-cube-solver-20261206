@@ -47,10 +47,24 @@ is replayed on the original cube before it is accepted.
 
 | cube | moves | par | points |
 |------|-------|-----|--------|
+| i001 | 19 | 16 | 767.313 |
+| i002 | 20 | 14 | 592.000 |
+| i003 | 20 | 15 | 650.000 |
+| i004 | 19 | 14 | 634.349 |
+| i005 | 19 | 16 | 767.313 |
+| i006 | 19 | 14 | 634.349 |
+| i007 | 20 | 16 | 712.000 |
+| i008 | 19 | 15 | 698.615 |
+| i009 | 20 | 15 | 650.000 |
+| i010 | 16 | 15 | 903.125 |
 
-Score: TBD (new practice set, to be measured)
-about 22 seconds wall for the set on one CPU. Two runs produce
-byte-identical outputs.
+Score **700,906** on the 20261206 practice set (house baseline two-phase
+1.0.0 measured on the same set: 585,405 — strictly above, +115,501),
+all 10 instances answered, total 191 moves. Two grade-local executions
+took 18.5 s and 19.9 s of the 60 s wall budget, and the L1 regrade
+reproduced the outputs byte for byte. A direct double run of
+`node main.ts` on the practice input also produced byte-identical outputs
+(`diff -r` clean).
 
 ## Files
 
